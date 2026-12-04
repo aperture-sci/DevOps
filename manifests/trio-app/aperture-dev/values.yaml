@@ -1,6 +1,6 @@
 buslog:
   image:
-    tag: main-9dd45c0
+    tag: main-0e66507
     repository: docker.io/aperturesci/buslog
   replicaCount: 2
   rollout:
