@@ -19,7 +19,7 @@ buslog:
           - setWeight: 100
 ctrlr:
   image:
-    tag: main-08174b5
+    tag: main-13ab338
     repository: docker.io/aperturesci/ctrlr
   replicaCount: 3
   rollout:
