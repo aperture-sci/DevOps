@@ -38,7 +38,7 @@ ctrlr:
           - setWeight: 100
 flask-ui:
   image:
-    tag: main-bcb1e30
+    tag: main-030bfed
     repository: docker.io/aperturesci/flask-ui
   replicaCount: 2
   rollout:
