@@ -1,6 +1,6 @@
 buslog:
   image:
-    tag: main-72d1262
+    tag: main-fb560ac
     repository: docker.io/aperturesci/buslog
   replicaCount: 2
   rollout:
